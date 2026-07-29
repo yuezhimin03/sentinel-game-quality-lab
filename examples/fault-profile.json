@@ -1,0 +1,7 @@
+{
+  "description": "CI stress profile: 8% loss, 25% duplication and six-tick jitter",
+  "seed": 20260729,
+  "loss_rate": 0.08,
+  "duplicate_rate": 0.25,
+  "max_delay_ticks": 6
+}
